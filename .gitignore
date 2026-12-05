@@ -1,0 +1,40 @@
+# Ambiente virtual
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Modelos de inteligência artificial
+models/
+*.bin
+*.pt
+*.gguf
+
+# Armazenamento local
+storage/
+*.db
+*.sqlite
+*.sqlite3
+
+# Arquivos audiovisuais
+*.mp4
+*.wav
+*.mp3
+*.mkv
+*.webm
+
+# Configurações privadas
+.env
+.env.*
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Windows
+Thumbs.db
+Desktop.ini
